@@ -225,4 +225,5 @@ figcaption{margin-top:12px;font-size:15px;line-height:1.5;color:var(--soft)}
 .proj .info{margin:0;max-width:none;text-align:left}.proj .desc{margin-inline:0}.proj .base{justify-content:flex-start}
 .proj .media{aspect-ratio:4/3}.proj .media.v{aspect-ratio:auto}.proj .stage.solo{padding:clamp(16px,2.2vw,32px)}
 }
+.slim>.stage{max-width:860px;margin-inline:auto;padding:clamp(16px,2.6vw,36px)}.slim .sec>figure:not(:has(.win,.flow)){max-width:720px}.slim figure .stage.solo{padding:clamp(14px,2vw,28px)}
 @media(max-width:760px){.me{grid-template-columns:minmax(0,1fr);text-align:center}.me h1,.me p{margin-inline:auto}.me>img{width:min(280px,80%);margin:0 auto}.row,.gal,.brings,.jobs li,.trio{grid-template-columns:minmax(0,1fr)}.proj .media{aspect-ratio:16/11}.proj .media.v{aspect-ratio:auto}.shots.few,.shots.ph{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
