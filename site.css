@@ -133,6 +133,7 @@ body{background:linear-gradient(#fff 0,#fff 240px,#FCFDFD 900px,#fff 1500px,#fff
 .art img{filter:grayscale(var(--g,1))}
 
 /* inner pages */
+.bar .logo{justify-self:start;transition:scale .35s cubic-bezier(.3,1.7,.5,1)}.bar .logo:hover{scale:1.07}
 .head{text-align:center;padding:clamp(44px,8vh,92px) 0 clamp(36px,5vw,64px)}
 .head h1{font-size:clamp(38px,4.9vw,70px);line-height:1.05;max-width:16em;margin:0 auto}
 .head p{max-width:36em;margin:20px auto 0;font-size:clamp(17px,1.3vw,20px);color:var(--soft)}
