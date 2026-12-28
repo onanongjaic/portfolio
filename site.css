@@ -196,7 +196,7 @@ figcaption{margin-top:12px;font-size:15px;line-height:1.5;color:var(--soft)}
 .side{margin-top:10px;color:var(--soft)}.grp h2{font-size:clamp(26px,2.8vw,42px);line-height:1.1}.grp{margin-top:clamp(56px,7vw,104px)}
 #lb{border:0;padding:0;background:none;max-width:min(96vw,1500px);max-height:94vh;cursor:zoom-out}#lb::backdrop{background:rgba(12,14,14,.86)}#lb img{border-radius:12px;max-height:90vh;width:auto;margin:auto}#lb button{position:fixed;top:16px;right:16px}
 .me{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center;text-align:left}
-.me h1,.me p{margin-left:0}.me h1{font-size:clamp(36px,4.6vw,66px)}
+.me h1,.me p{margin-left:0}.me p+p{margin-top:12px}.me h1{font-size:clamp(36px,4.6vw,66px)}
 .me>img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:26px;box-shadow:0 0 0 9px rgba(255,255,255,.7),0 0 0 10px rgba(28,38,41,.07),0 34px 60px -34px rgba(28,38,41,.45)}
 .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 26px;align-items:center}
 .brings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}.brings>div{padding:28px clamp(22px,2.6vw,36px)}
